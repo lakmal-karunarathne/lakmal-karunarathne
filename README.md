@@ -21,7 +21,7 @@ I'm an Auckland-based IT professional with experience spanning **full-stack soft
 
 - 🔭 Building and supporting enterprise applications with **C#, ASP.NET Core, Angular, REST APIs, and SQL**.
 - 🐧 Working with **Linux, Docker, networking, cloud hosting, and system troubleshooting**.
-- 🛠️ Contributing as a **C & Linux Developer Volunteer** with Kauricone / Sharpweb Ltd in New Zealand.
+- 🛠️ **C & Linux Developer** at **Sharpweb Ltd (Kauricone)** in New Zealand.
 - 🎓 **MSc in Network and Information Security** and **BSc (Hons) in Computing**.
 - 🌱 Interested in **software engineering, systems/network engineering, DevOps, cloud infrastructure, and cybersecurity**.
 - 🤝 Open to collaborating on practical open-source and engineering projects.
@@ -83,7 +83,7 @@ I'm an Auckland-based IT professional with experience spanning **full-stack soft
 > Some enterprise projects I've worked on are proprietary. Below are examples of the kinds of work I do; add public repositories or safe, anonymised case studies when available.
 
 - **Enterprise ERP and Local Government Systems** — .NET Core, Angular, MySQL/MariaDB, BIRT reporting, external integrations, and cloud deployment.
-- **C & Linux Open-Source Contributions** — debugging, source-code investigation, and bug fixing through current volunteer development work.
+- **C & Linux Open-Source Contributions** — I investigate bugs, implement fixes and test changes on Linux for Kauricone.
 - **Infrastructure & Automation** — Linux services, Docker deployments, server management, VPNs, and CI/CD workflows.
 
 <!-- Add links to public repositories here once available. Never publish proprietary code, credentials, or client data. -->
